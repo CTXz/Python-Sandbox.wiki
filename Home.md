@@ -4,7 +4,7 @@ This wiki initially serves as a part of my python programming courses and is ope
 
 ### 1. Getting started
 
-1.1 - [Installing python](Installation)
-1.2 - [Executing python](Execution)
-1.3 - [Getting the right tools](Tools)
-1.4 - [Hello world](HelloWorld)
+1.1 - [Installing python](Installation) <br>
+1.2 - [Executing python](Execution) <br>
+1.3 - [Getting the right tools](Tools) <br>
+1.4 - [Hello world](HelloWorld) <br>
