@@ -77,7 +77,7 @@ This data type indicates a decimal value arrhythmic operations such as addition,
 Converting types can be done by calling type functions. Those are called by indicating the type, followed by parenthesis, where the value who's type is to be converted, is passed as parameter. The function then returns the passed value as the new type.
 
 Example:
-```
+```python
 "I'm " + str(21) + " years old" # This will work as we convert an int to a string
 "I'm " + "21" + " years old"    # This will work too
 
@@ -85,4 +85,4 @@ Example:
 10 + 10                         # This will work too
 ```
 
-As you can see, the converting isn't very useful in our example as we're not working with variables yet.
+As you can see, the converting isn't very useful in our example since we're not working with variables yet.
