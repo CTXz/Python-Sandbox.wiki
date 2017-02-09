@@ -6,7 +6,7 @@ This wiki initially serves as a part of my python programming courses and is ope
 
 1.1 - [Installing python](Installation) <br>
 1.2 - [Cloning this repository](Cloning) <br>
-1.3 - [Executing python](Execution) <br>
+1.3 - [Executing python](Executing Python) <br>
 1.4 - [Getting the right tools](Tools) <br>
 
 ### 2. Programming basics
