@@ -10,4 +10,4 @@ This wiki initially serves as a part of my python programming courses and is ope
 1.4 - [Getting the right tools](Tools) <br>
 
 ### 2. Programming basics
-2.1 - [Hello world](Hello World) <br>
+2.1 - [Hello World](Hello World) <br>
