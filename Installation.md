@@ -23,7 +23,7 @@ or for Ubuntu 16.04+
 #### Arch Linux
 Get the latest python 3 package from the official `extra` repository
 
-```sudo pacman -S python```
+```sudo pacman -S python3```
 
 #### Fedora
 (Coming soon)
