@@ -1,5 +1,3 @@
-# Installing python
-
 If your Linux distribution isn't listed here, please install the appropriate python 3 package provided by your package manager, or install the binary release.
 
 All examples used in this repository have been written using Python 3 or higher.
