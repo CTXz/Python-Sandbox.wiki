@@ -29,7 +29,7 @@ You may have noticed that we're using quotation marks around the Hello World par
 To get the type of a value, use the ```type(x)``` function, where x is the value parameter. Because the type(x) function returns the type itself, it will print <class 'type'>. To get the name of the type as a string, you can call the __name__ member of the type object. See example
 
 Example:
-```
+```python
 print(type(20))                          # This will print <class 'int'>
 print(type(20).__name__)                 # This will print int
 
