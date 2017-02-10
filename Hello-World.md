@@ -73,7 +73,20 @@ This data type indicates a decimal value arrhythmic operations such as addition,
 '1.5' + 1.2 # This will not work
 ```
 
-#### Converting types
+#### bool
+This data type indicates a conditional that can either be ___True___ or ___False___, where True may also be written as ___1___ or False may also be written as ___0___. Booleans are mainly used in conditional statements which will be discussed later.
+
+```python
+True  # This is a true boolean
+False # This is a false boolean
+1     # This may be used to indicate a true boolean, but will be assigned as int by default
+0     # This may be used to indicate a false boolean, but will be assigned as int by default
+
+bool(1) # This will return true
+bool(0) # This will return false
+```
+
+### Converting types
 Converting types can be done by calling type functions. Those are called by indicating the type, followed by parenthesis, where the value who's type is to be converted, is passed as parameter. The function then returns the passed value as the new type.
 
 Example:
