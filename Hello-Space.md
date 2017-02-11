@@ -44,7 +44,7 @@ In this example, we addition ```"My favorite color is " ``` with the data refere
 
 You may also pass color as a separate parameter into ```print()```. A additional parameter can added after a comma, where the comma acts as a separator. This is only possible if the function allows multiple parameters. You'll get to know more about function parameters later on.
 
-__Note:___ Passing values as a new parameters to print will insert a white space into the output.
+__Note:__ Passing values as a new parameters to print will insert a white space into the output.
 
 Example:
 ```python
@@ -57,7 +57,7 @@ If you're uncertain why there is no no white space at the end of the first param
 You may also define one variable to the referenced data of another variable
 
 Example:
-```
+```python
 Color = "black"
 Color2 = Color # This will reference to "black"
 ````
@@ -107,3 +107,12 @@ print("Bye", planet);   # Call planet variable(mars) and append it to "Bye"
 ```
 
 We then repeat this process after redefining planet to ```"Saturn"```
+
+### Usage
+
+Variables are mainly used to:
+
+- make the code more readable and understandable
+- avoid common repetition
+- change data and values during run-time
+- temporary store data
